@@ -7,5 +7,5 @@ __pycache__/
 .venv/
 venv/
 
-# Локальная копия исходного архива
+# Исходный ZIP хранится локально, распакованные данные находятся в data/
 /data/bouquet-flowers-yndxlcm.zip

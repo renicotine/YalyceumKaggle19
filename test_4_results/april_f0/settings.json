@@ -1,0 +1,30 @@
+{
+  "widths": [
+    32,
+    64,
+    128,
+    224
+  ],
+  "size": 160,
+  "source_size": 192,
+  "seed": 450,
+  "angle": 1.6,
+  "erase": 0.06,
+  "epochs": 155,
+  "balance": 0.45,
+  "smooth": 0.005,
+  "mix": 0.25,
+  "lr": 0.0022,
+  "saturation": 0.38,
+  "context": 1.45,
+  "zoom_min": 0.72,
+  "early_size": 128,
+  "wave": true,
+  "head": "focus",
+  "contrast": true,
+  "kind": "plain",
+  "dual": true,
+  "fade": 0.82,
+  "decay": 0.035,
+  "loss": "ce"
+}
